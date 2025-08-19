@@ -1,0 +1,4 @@
+Para iniciar el proyecto debes escribir en tu terminal:
+instalar depencdecias
+1. npm install
+2. node server/app.js 
